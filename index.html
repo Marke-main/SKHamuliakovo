@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ŠK Hamuliakovo</title>
+<meta name="claude:search" content="Web športového klubu ŠK Hamuliakovo s tmavým futuristickým vzhľadom: najbližší zápas s odpočtom, novinky, oddiely, e-shop s klubovým oblečením, galéria a prihláška detí.">
+<meta name="description" content="Športový klub Hamuliakovo: futbal, volejbal a florbal pre deti aj dospelých. Najbližší zápas, rozpisy, e-shop a prihláška.">
+<meta name="theme-color" content="#040a07">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#obsah">Preskočiť na obsah</a>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="index.html"><img src="img/logo.png" alt="" width="46" height="46"><span>ŠK Hamuliakovo</span></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Hlavné menu"><a href="index.html" aria-current=page>Domov</a><a href="a-muzstvo.html">A mužstvo</a><a href="futbal-mladez.html">Futbal mládež</a><a href="volejbal-zeny.html">Volejbal ženy</a><a href="volejbal-mladez.html">Volejbal mládež</a><a href="florbal.html">Florbal</a><a href="galeria.html">Galéria</a><a href="eshop.html">E-shop</a><a href="kontakty.html">Kontakty</a><a href="prihlaska.html" class=cta>Prihlásiť dieťa</a></nav>
+</div></header>
+<main id="obsah">
+<section class="hero">
+<div class="floor" aria-hidden="true"></div>
+<div class="wrap hero-grid">
+<div class="next" id="next"><h1 style="font-size:2.6rem">ŠK Hamuliakovo</h1><p class="note">Načítavame najbližší zápas.</p></div>
+<div class="crest" aria-hidden="true"><svg viewBox="0 0 300 300" aria-hidden="true" fill="none"><circle cx="150" cy="150" r="146" stroke="#22e07a" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="150" cy="150" r="134" stroke="#22e07a" stroke-width="2" stroke-dasharray="90 160 30 200" stroke-linecap="round" style="filter:drop-shadow(0 0 6px #22e07a)"/><circle cx="150" cy="150" r="120" stroke="#ff2d52" stroke-opacity=".8" stroke-width="2" stroke-dasharray="26 500" stroke-linecap="round"/></svg><img src="img/logo.png" alt="" width="300" height="300"></div>
+</div>
+<div class="wrap"><div class="strip" id="strip" hidden></div></div>
+</section>
+
+<section class="sec"><div class="wrap">
+<h2>Novinky</h2>
+<div class="grid news" id="news"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<h2>Kto sme</h2>
+<div class="about">
+<p id="about-text"></p>
+<div class="hud nums rv" id="nums"></div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<h2>Naše oddiely</h2>
+<div class="grid sections" id="sections"></div>
+</div></section>
+
+<section class="join"><div class="wrap sec" style="padding-block:clamp(36px,6vw,64px)">
+<div><h2>Chcete hrať s nami?</h2><p>Prihláste dieťa do futbalu, volejbalu alebo florbalu. Ozveme sa vám s termínom prvého tréningu.</p></div>
+<a class="btn red" href="prihlaska.html">Prihlásiť dieťa</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+<img src="img/logo.png" alt="Erb ŠK Hamuliakovo" width="64" height="64">
+<div><p><b>ŠK Hamuliakovo</b></p><p>Pri píle 531/4<br>900 43 Hamuliakovo</p><p>peto.vass@gmail.com</p></div>
+<div><p><b>Oddiely</b></p><a href="a-muzstvo.html">A mužstvo</a><br><a href="futbal-mladez.html">Futbal mládež</a><br><a href="volejbal-zeny.html">Volejbal ženy</a><br><a href="volejbal-mladez.html">Volejbal mládež</a><br><a href="florbal.html">Florbal</a><br></div>
+<div><p><b>Klub</b></p><a href="galeria.html">Galéria</a><br><a href="eshop.html">E-shop</a><br><a href="kontakty.html">Kontakty</a><br><a href="prihlaska.html">Prihlásiť dieťa</a><p style="margin-top:10px">Instagram: sk_hamuliakovo<br>Facebook: ŠK Hamuliakovo</p></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

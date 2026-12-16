@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galéria | ŠK Hamuliakovo</title>
+<meta name="description" content="Fotogaléria ŠK Hamuliakovo: zápasy, tréningy a klubové akcie.">
+<meta name="theme-color" content="#040a07">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#obsah">Preskočiť na obsah</a>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="index.html"><img src="img/logo.png" alt="" width="46" height="46"><span>ŠK Hamuliakovo</span></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Hlavné menu"><a href="index.html">Domov</a><a href="a-muzstvo.html">A mužstvo</a><a href="futbal-mladez.html">Futbal mládež</a><a href="volejbal-zeny.html">Volejbal ženy</a><a href="volejbal-mladez.html">Volejbal mládež</a><a href="florbal.html">Florbal</a><a href="galeria.html" aria-current=page>Galéria</a><a href="eshop.html">E-shop</a><a href="kontakty.html">Kontakty</a><a href="prihlaska.html" class=cta>Prihlásiť dieťa</a></nav>
+</div></header>
+<main id="obsah">
+<section class="page-head"><div class="wrap"><h1>Galéria</h1><p>Fotky zo zápasov, tréningov a klubových akcií.</p></div></section><div class="wrap body"><div class="tabs" id="filters" role="tablist" aria-label="Filter fotiek"></div>
+<p class="note" id="gal-empty" style="margin-bottom:22px">Fotky sem pridáme postupne počas sezóny.</p>
+<div class="grid gallery" id="gallery"></div>
+<dialog id="lightbox"><img alt=""><p></p><form method="dialog"><button class="btn">Zavrieť</button></form></dialog></div>
+</main>
+<footer><div class="wrap">
+<img src="img/logo.png" alt="Erb ŠK Hamuliakovo" width="64" height="64">
+<div><p><b>ŠK Hamuliakovo</b></p><p>Pri píle 531/4<br>900 43 Hamuliakovo</p><p>peto.vass@gmail.com</p></div>
+<div><p><b>Oddiely</b></p><a href="a-muzstvo.html">A mužstvo</a><br><a href="futbal-mladez.html">Futbal mládež</a><br><a href="volejbal-zeny.html">Volejbal ženy</a><br><a href="volejbal-mladez.html">Volejbal mládež</a><br><a href="florbal.html">Florbal</a><br></div>
+<div><p><b>Klub</b></p><a href="galeria.html">Galéria</a><br><a href="eshop.html">E-shop</a><br><a href="kontakty.html">Kontakty</a><br><a href="prihlaska.html">Prihlásiť dieťa</a><p style="margin-top:10px">Instagram: sk_hamuliakovo<br>Facebook: ŠK Hamuliakovo</p></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

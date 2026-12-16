@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prihláška detí | ŠK Hamuliakovo</title>
+<meta name="description" content="Prihláška dieťaťa do futbalu, volejbalu alebo florbalu v ŠK Hamuliakovo.">
+<meta name="theme-color" content="#040a07">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#obsah">Preskočiť na obsah</a>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="index.html"><img src="img/logo.png" alt="" width="46" height="46"><span>ŠK Hamuliakovo</span></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Hlavné menu"><a href="index.html">Domov</a><a href="a-muzstvo.html">A mužstvo</a><a href="futbal-mladez.html">Futbal mládež</a><a href="volejbal-zeny.html">Volejbal ženy</a><a href="volejbal-mladez.html">Volejbal mládež</a><a href="florbal.html">Florbal</a><a href="galeria.html">Galéria</a><a href="eshop.html">E-shop</a><a href="kontakty.html">Kontakty</a><a href="prihlaska.html" aria-current=page class=cta>Prihlásiť dieťa</a></nav>
+</div></header>
+<main id="obsah">
+<section class="page-head"><div class="wrap"><h1>Prihláste dieťa</h1><p>Vyplňte formulár. Tréner sa vám ozve s termínom prvého tréningu.</p></div></section><div class="wrap body"><form class="f hud formbox" name="prihlaska" method="POST" action="dakujeme.html" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="prihlaska">
+<p hidden><label>Nevypĺňať <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<label for="p-dieta">Meno a priezvisko dieťaťa<input id="p-dieta" name="dieta" required></label>
+<label for="p-vek">Vek dieťaťa<input id="p-vek" name="vek" type="number" min="3" max="18" inputmode="numeric" required></label>
+<label for="p-oddiel">Kam ho chcete prihlásiť<select id="p-oddiel" name="oddiel" required><option value="">Vyberte oddiel</option><option>Futbal</option><option>Volejbal</option><option>Florbal</option></select></label>
+<label for="p-rodic">Meno rodiča<input id="p-rodic" name="rodic" required autocomplete="name"></label>
+<label for="p-tel">Telefón na rodiča<input id="p-tel" name="telefon" type="tel" required autocomplete="tel"></label>
+<label for="p-mail">E-mail rodiča<input id="p-mail" name="email" type="email" required autocomplete="email"></label>
+<label class="check" for="p-suhlas"><input id="p-suhlas" type="checkbox" name="suhlas" required> Som zákonný zástupca dieťaťa a súhlasím, aby ŠK Hamuliakovo použil tieto údaje na vybavenie prihlášky.</label>
+<button class="btn red" type="submit">Odoslať prihlášku</button>
+<p class="msg" role="status"></p>
+</form></div>
+</main>
+<footer><div class="wrap">
+<img src="img/logo.png" alt="Erb ŠK Hamuliakovo" width="64" height="64">
+<div><p><b>ŠK Hamuliakovo</b></p><p>Pri píle 531/4<br>900 43 Hamuliakovo</p><p>peto.vass@gmail.com</p></div>
+<div><p><b>Oddiely</b></p><a href="a-muzstvo.html">A mužstvo</a><br><a href="futbal-mladez.html">Futbal mládež</a><br><a href="volejbal-zeny.html">Volejbal ženy</a><br><a href="volejbal-mladez.html">Volejbal mládež</a><br><a href="florbal.html">Florbal</a><br></div>
+<div><p><b>Klub</b></p><a href="galeria.html">Galéria</a><br><a href="eshop.html">E-shop</a><br><a href="kontakty.html">Kontakty</a><br><a href="prihlaska.html">Prihlásiť dieťa</a><p style="margin-top:10px">Instagram: sk_hamuliakovo<br>Facebook: ŠK Hamuliakovo</p></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

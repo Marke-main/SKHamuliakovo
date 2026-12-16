@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-shop | ŠK Hamuliakovo</title>
+<meta name="description" content="Klubový e-shop ŠK Hamuliakovo: tréningové a fanúšikovské oblečenie. Objednávku vyplníte priamo na stránke.">
+<meta name="theme-color" content="#040a07">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#obsah">Preskočiť na obsah</a>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="index.html"><img src="img/logo.png" alt="" width="46" height="46"><span>ŠK Hamuliakovo</span></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Hlavné menu"><a href="index.html">Domov</a><a href="a-muzstvo.html">A mužstvo</a><a href="futbal-mladez.html">Futbal mládež</a><a href="volejbal-zeny.html">Volejbal ženy</a><a href="volejbal-mladez.html">Volejbal mládež</a><a href="florbal.html">Florbal</a><a href="galeria.html">Galéria</a><a href="eshop.html" aria-current=page>E-shop</a><a href="kontakty.html">Kontakty</a><a href="prihlaska.html" class=cta>Prihlásiť dieťa</a></nav>
+</div></header>
+<main id="obsah">
+<section class="page-head"><div class="wrap"><h1>Klubový e-shop</h1><p>Vyberte si oblečenie, veľkosť a množstvo. Objednávku pošlete cez formulár, ozveme sa vám kvôli platbe a prevzatiu. Veľkosti máme od 4XS po 2XL.</p></div></section><div class="wrap body">
+<div class="grid products" id="products"></div>
+<div class="hud order" id="objednavka">
+<div><h2>Vaša objednávka</h2>
+<ul class="cart" id="cart"></ul>
+<p class="empty" id="empty">Zatiaľ ste nič nepridali. Vyberte tovar vyššie.</p>
+<p class="total" id="total" hidden>Spolu: <b></b></p></div>
+<form class="f" id="order" name="objednavka" method="POST" action="dakujeme.html" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="objednavka">
+<p hidden><label>Nevypĺňať <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<input type="hidden" name="polozky" id="items">
+<label for="o-meno">Meno a priezvisko<input id="o-meno" name="meno" required autocomplete="name"></label>
+<label for="o-tel">Telefón<input id="o-tel" name="telefon" type="tel" required autocomplete="tel"></label>
+<label for="o-mail">E-mail<input id="o-mail" name="email" type="email" required autocomplete="email"></label>
+<label for="o-poz">Poznámka (nepovinné)<textarea id="o-poz" name="poznamka" rows="3"></textarea></label>
+<button class="btn red" type="submit">Odoslať objednávku</button>
+<p class="msg" role="status"></p>
+</form></div></div>
+<a class="btn red fab" id="fab" href="#objednavka">Objednávka (<span id="fab-n">0</span>)</a>
+</main>
+<footer><div class="wrap">
+<img src="img/logo.png" alt="Erb ŠK Hamuliakovo" width="64" height="64">
+<div><p><b>ŠK Hamuliakovo</b></p><p>Pri píle 531/4<br>900 43 Hamuliakovo</p><p>peto.vass@gmail.com</p></div>
+<div><p><b>Oddiely</b></p><a href="a-muzstvo.html">A mužstvo</a><br><a href="futbal-mladez.html">Futbal mládež</a><br><a href="volejbal-zeny.html">Volejbal ženy</a><br><a href="volejbal-mladez.html">Volejbal mládež</a><br><a href="florbal.html">Florbal</a><br></div>
+<div><p><b>Klub</b></p><a href="galeria.html">Galéria</a><br><a href="eshop.html">E-shop</a><br><a href="kontakty.html">Kontakty</a><br><a href="prihlaska.html">Prihlásiť dieťa</a><p style="margin-top:10px">Instagram: sk_hamuliakovo<br>Facebook: ŠK Hamuliakovo</p></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

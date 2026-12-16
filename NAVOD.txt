@@ -1,0 +1,36 @@
+ŠK HAMULIAKOVO: WEB
+
+ČO JE V BALÍKU
+  web/        samotný web (stránky, obrázky, štýl, data.js)
+  netlify/    funkcia, ktorá po zápase sama dopíše výsledky z ligových stránok
+  netlify.toml, package.json   nastavenia pre Netlify
+
+NASADENIE NA NETLIFY
+Pretiahnutie priečinka v prehliadači NEstačí. Funkcia na výsledky potrebuje celý balík.
+  Možnosť A (odporúčam): nahrajte obsah tohto priečinka do nového repozitára na GitHube.
+    V Netlify zvoľte Add new project > Import an existing project a vyberte repozitár.
+    Nič ďalšie nastavovať netreba, všetko je v netlify.toml.
+  Možnosť B: v tomto priečinku spustite  npx netlify-cli deploy --prod
+Nový web nahradí doterajšiu stránku skhamuliakovo.netlify.app.
+
+OBJEDNÁVKY A PRIHLÁŠKY NA E-MAIL
+Formuláre ukladá Netlify Forms. E-mail na každú objednávku a prihlášku nastavíte takto:
+  Netlify > váš web > Forms > Form notifications > Add notification > Email notification
+  Pridajte formulár "objednavka" aj "prihlaska" a ako adresu zadajte peto.vass@gmail.com.
+Ak odoslanie zlyhá, stránka ponúkne otvoriť e-mail s vyplnenou objednávkou.
+Po prvom nasadení overte: odošlite skúšobnú objednávku a skontrolujte, či e-mail dorazil.
+
+AUTOMATICKÉ VÝSLEDKY
+Po zápase web sám stiahne výsledok z ligovej stránky (do pol hodiny od zverejnenia).
+Skontrolujete to na adrese  adresa-webu/api/vysledky  (zobrazí doplnené výsledky).
+Chyby sťahovania: Netlify > Logs > Functions.
+Výsledok, ktorý do data.js napíšete ručne, má vždy prednosť.
+Nedopĺňajú sa: U10, U8, U7, predprípravka (Športnet tam výsledky nezverejňuje).
+
+ČO UPRAVUJETE (súbor web/data.js, otvorte v Poznámkovom bloku)
+  novinky            NEWS
+  kto sme            KTO_SME (text a čísla)
+  zápasy, termíny    TEAMS
+  tovar a ceny       PRODUCTS (fotky sú v web/img/produkty/, názov súboru = id tovaru)
+  fotky do galérie   nahrajte do web/img/galeria/ a pridajte riadok do PHOTOS
+Po úprave súbor znova nahrajte (GitHub) alebo spustite nasadenie.
